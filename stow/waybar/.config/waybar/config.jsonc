@@ -81,8 +81,8 @@
         "format-icons": {
             "1": "󰖟", // browser
             "2": "󰆍", // terminal
-            "3": "󰉋", // files
-            "4": "󰇚", // Motrix / downloads
+            "3": "󰉋", // files (yazi + motrix)
+            "4": "󰊗", // games (empty; launch manually)
             "5": "󰙯", // Discord
             "default": "󰄯"
         },
