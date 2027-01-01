@@ -31,9 +31,6 @@
 | `download <url>` | Download with aria2 (16 connections) |
 | `anime-fast` | Play anime via ani-cli |
 | `fdelete <path>...` | Safe `rm -rf` with explicit paths |
-| `mic` | Reconnect the phone mic over Wi-Fi and set `Scrcpy_Mic` as default |
-| `mic-usb` | USB-once reconnect after a phone reboot (`adb tcpip 5555`) |
-| `mic-off` | Switch the default input back to the laptop mic |
 | `path_add <dir>` | Add a directory to `PATH` if missing |
 | `z <dir>` | Jump to a directory (zoxide) |
 | `zi` | Interactive zoxide jump |
@@ -44,21 +41,6 @@
 | `pkg_search <term>` | Search packages |
 | `aliases` | Show the live alias/function list |
 | `cheatsheet` | Open this reference |
-
-## Phone mic (scrcpy)
-
-```bash
-mic        # reconnect + restart scrcpy + set Scrcpy_Mic as default
-mic-usb    # USB once after a phone reboot; switches ADB to TCP 5555
-mic-off    # switch back to the built-in laptop mic
-```
-
-Override the phone address when needed:
-
-```bash
-PHONE_ADB=192.168.1.50:5555 mic
-PHONE_IP=192.168.1.50 mic-usb
-```
 
 ## Package manager
 
