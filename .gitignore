@@ -2,3 +2,6 @@
 stow/fastfetch/.config/fastfetch/backups/
 __pycache__/
 *.pyc
+
+# hypr config backups
+stow/hypr/.config/hypr/backups/
